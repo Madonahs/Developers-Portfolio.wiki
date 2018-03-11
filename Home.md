@@ -13,4 +13,3 @@ Once you click on the branch it should tell you where Master is, and when do ple
 
 ![ab](https://user-images.githubusercontent.com/11560987/37258146-2ad318d0-2541-11e8-963c-1541b16333a3.PNG)
 
-_** Again Thank you.**_
