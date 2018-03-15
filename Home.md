@@ -6,12 +6,20 @@ If you are new please start by reading CONTRIBUTING.md, CODESTYLE.md and checkou
 
 Link Please Let's Follow this [GuideLines](https://google.github.io/styleguide/javaguide.html)
 
-## Branches:
+# Contributors:
+Thanks goes to these ❤️ wonderful people who made this possible:
 
-If you have a branch always merge Master into your branch before you create a PR See image:
-![bran](https://user-images.githubusercontent.com/11560987/37258145-297edb5e-2541-11e8-8735-aeff6e1ce973.PNG)
-
-Once you click on the branch it should tell you where Master is, and when do please let's delete our branches and start new ones 👍 
-
-![ab](https://user-images.githubusercontent.com/11560987/37258146-2ad318d0-2541-11e8-963c-1541b16333a3.PNG)
+https://github.com/dri94
+https://github.com/radoalbert110
+https://github.com/davidmc5
+https://github.com/xsorifc28
+https://github.com/kiduel
+https://github.com/Julianp1
+https://github.com/SrChip15
+https://github.com/CleverChuk
+https://github.com/emmaunel
+https://github.com/trobbierob
+https://github.com/drmaluta
+https://github.com/HemantNimje
+https://github.com/Jantzilla
 
