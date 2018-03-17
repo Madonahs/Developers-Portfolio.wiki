@@ -11,6 +11,8 @@ Thanks goes to these wonderful people who made this possible:
 |[<img src="https://user-images.githubusercontent.com/11560987/37497358-ca80e2d0-2885-11e8-844c-44a681196af6.png" width="100px;"/><br /><sub>kiduel</sub>](https://github.com/kiduel)<br /> |[<<img src="https://user-images.githubusercontent.com/11560987/37544953-d8321818-2934-11e8-9972-7b5550d2da3e.jpg" width="100px;"/><br /><sub>Rakesh Praneeth</sub>](https://github.com/rakeshpraneeth)<br >| [<img src="https://user-images.githubusercontent.com/11560987/37497485-8afcc98e-2886-11e8-9d25-d838f47f9d82.png" width="100px;"/><br /><sub>Sri</sub>](https://github.com/SrChip15)<br /> | [<img src="https://user-images.githubusercontent.com/11560987/37497523-bb043964-2886-11e8-807a-91cf4432fe69.jpg" width="100px;"/><br /><sub>Terence</sub>](https://github.com/trobbierob)<br /> | [<img src="https://user-images.githubusercontent.com/11560987/37497546-e0e6261a-2886-11e8-8c40-b363d3b21446.jpg" width="100px;"/><br /><sub>Hemantkumar Nimje</sub>](https://github.com/HemantNimje)<br /> | [<img src="https://user-images.githubusercontent.com/11560987/37545001-104b4666-2935-11e8-8a67-dffad4b37e91.jpg" width="100px;"/><br /><sub>Ravneet Singh</sub>](https://github.com/rssinghji)<br > |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 
+[<img src="https://user-images.githubusercontent.com/11560987/37559333-09ebcb48-29f2-11e8-9fe4-1aa293961bed.png" width="100px;"/><br/><sub>Jullian Philips</sub>](https://github.com/JulianPhillips)<br>
+
 
 
 
